@@ -1,0 +1,13 @@
+TechCorp Company Handbook - Employee Guidelines
+
+Welcome to TechCorp! We are a specialized AI development company founded in 2023. Our company has the following specific policies:
+
+1. Work Schedule: TechCorp operates on a flexible 4-day work week (Monday to Thursday). All employees get Friday off for personal projects or learning.
+
+2. Remote Work: All TechCorp employees can work remotely up to 3 days per week. Office presence is required on Tuesdays and Thursdays for team collaboration.
+
+3. Learning Budget: Each employee gets $2000 per year for courses, conferences, or certifications related to AI and machine learning.
+
+4. Vacation Policy: TechCorp provides 25 days of paid vacation per year, plus 5 additional days for professional development conferences.
+
+5. Health Benefits: Full health insurance covering medical, dental, and vision. Mental health counseling sessions covered up to 12 per year.

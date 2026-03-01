@@ -1,0 +1,17 @@
+TechCorp Hiring Process and Requirements
+
+TechCorp has a unique and streamlined hiring process designed to find AI-focused engineers:
+
+Stage 1 - Initial Screening: Resume review focused on AI/ML experience, open-source contributions, and passion projects involving machine learning.
+
+Stage 2 - Technical Challenge: Candidates must build a small AI application (inference, fine-tuning, or prompt engineering) within 48 hours. We accept solutions using any framework (Ollama, Hugging Face, LangChain, etc.).
+
+Stage 3 - System Design Interview: Candidates discuss how they would architect an AI system considering privacy, latency, and accuracy trade-offs.
+
+Stage 4 - Culture Fit: Final round with team leads discussing values, work style preferences, and learning goals.
+
+Special Requirement: All TechCorp engineers must have basic knowledge of how LLMs work internally. This is tested during the technical challenge and system design rounds.
+
+Timeline: The entire hiring process takes 2-3 weeks from application to offer.
+
+Note: TechCorp prioritizes hiring junior engineers with strong fundamentals over senior engineers with outdated AI knowledge.

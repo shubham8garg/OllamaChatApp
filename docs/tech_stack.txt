@@ -1,0 +1,19 @@
+TechCorp Technology Stack and Architecture
+
+TechCorp uses a specialized technology stack tailored for AI applications:
+
+Frontend: React with TypeScript and Tailwind CSS for responsive user interfaces.
+
+Backend: Python FastAPI for REST APIs, with async/await patterns for high performance.
+
+AI Models: We exclusively use open-source models deployed locally with Ollama. We never send user data to cloud APIs like OpenAI or Claude API. This ensures complete data privacy for our clients.
+
+Database: PostgreSQL for structured data with Redis for caching and session management.
+
+Deployment: Docker containers orchestrated with Kubernetes on premise or private cloud servers.
+
+Development Tools: VS Code, Git for version control, GitHub Actions for CI/CD pipelines.
+
+Monitoring: Prometheus for metrics, Grafana for visualization, ELK Stack for logging.
+
+This architecture prioritizes privacy, cost-effectiveness, and full control over AI model inference.
